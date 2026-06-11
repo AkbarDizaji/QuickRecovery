@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BadApi/BadApi.csproj" />
+    <Project Path="src/FastStartupApi/FastStartupApi.csproj" />
+    <Project Path="src/FinalApi/FinalApi.csproj" />
+    <Project Path="src/GracefulShutdownApi/GracefulShutdownApi.csproj" />
+    <Project Path="src/HealthChecksApi/HealthChecksApi.csproj" />
+  </Folder>
+</Solution>
